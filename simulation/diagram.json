@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "author": "Velxio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-velxio-esp32-devkit-c-v4",
+      "id": "esp32-devkit-c-v4",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602-i2c",
+      "id": "lcd1602_i2c_1796808314630_cc9fefm5t",
+      "top": -187,
+      "left": 196,
+      "attrs": {
+        "i2cAddress": "0x27",
+        "pins": "i2c",
+        "background": "green",
+        "color": "black",
+        "backlight": true
+      }
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "breadboard_1796809868185_jnfqbv1s2",
+      "top": 206,
+      "left": -728,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer_1796883127845_90ejm7lah",
+      "top": 170,
+      "left": -299,
+      "attrs": {
+        "hasSignal": false
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff",
+      "top": 249,
+      "left": -268,
+      "attrs": {
+        "color": "#000000",
+        "state": false,
+        "value": false
+      }
+    },
+    {
+      "type": "wokwi-pro-heater",
+      "id": "pro_heater_1796885521046_ynl2cdtkw",
+      "top": -258,
+      "left": -494,
+      "rotate": 180,
+      "attrs": {
+        "maxTemp": 300,
+        "tau": 40
+      }
+    },
+    {
+      "type": "wokwi-pro-ds18b20",
+      "id": "pro_ds18b20_1796885627371_aawt78dvw",
+      "top": -205,
+      "left": -723,
+      "rotate": 180,
+      "attrs": {
+        "temperature": 36
+      }
+    },
+    {
+      "type": "wokwi-pro-dc-motor",
+      "id": "pro_dc_motor_1796886196181_8ydofngdo",
+      "top": -185,
+      "left": -773,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gas-sensor",
+      "id": "gas_sensor_1796886453669_bh1leo3w7",
+      "top": 42,
+      "left": 385,
+      "rotate": 90,
+      "attrs": {
+        "ledPower": false,
+        "ledD0": false,
+        "gasLevel": 0
+      }
+    }
+  ],
+  "connections": [
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:SCL",
+      "esp32-devkit-c-v4:26",
+      "#22c55e",
+      []
+    ],
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:SDA",
+      "esp32-devkit-c-v4:27",
+      "#0000cc",
+      []
+    ],
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:GND",
+      "esp32-devkit-c-v4:GND.2",
+      "black",
+      []
+    ],
+    [
+      "breadboard_1796809868185_jnfqbv1s2:bn.50",
+      "esp32-devkit-c-v4:GND.3",
+      "black",
+      []
+    ],
+    [
+      "buzzer_1796883127845_90ejm7lah:1",
+      "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff:J",
+      "black",
+      []
+    ],
+    [
+      "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff:J",
+      "breadboard_1796809868185_jnfqbv1s2:bn.40",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:13",
+      "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff:J",
+      "#22c55e",
+      []
+    ],
+    [
+      "pro_heater_1796885521046_ynl2cdtkw:2",
+      "breadboard_1796809868185_jnfqbv1s2:bn.23",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:15",
+      "pro_heater_1796885521046_ynl2cdtkw:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "pro_ds18b20_1796885627371_aawt78dvw:GND",
+      "breadboard_1796809868185_jnfqbv1s2:bn.1",
+      "black",
+      []
+    ],
+    [
+      "pro_ds18b20_1796885627371_aawt78dvw:VDD",
+      "esp32-devkit-c-v4:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:4",
+      "pro_ds18b20_1796885627371_aawt78dvw:DQ",
+      "gold",
+      []
+    ],
+    [
+      "pro_dc_motor_1796886196181_8ydofngdo:-",
+      "breadboard_1796809868185_jnfqbv1s2:bn.5",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:5V",
+      "breadboard_1796809868185_jnfqbv1s2:bp.50",
+      "#cc0000",
+      []
+    ],
+    [
+      "buzzer_1796883127845_90ejm7lah:1",
+      "breadboard_1796809868185_jnfqbv1s2:47t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "buzzer_1796883127845_90ejm7lah:2",
+      "breadboard_1796809868185_jnfqbv1s2:48t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff:J",
+      "breadboard_1796809868185_jnfqbv1s2:48t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp32-devkit-c-v4:16",
+      "pro_dc_motor_1796886196181_8ydofngdo:+",
+      "#cc0000",
+      []
+    ],
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:VCC",
+      "breadboard_1796809868185_jnfqbv1s2:bp.33",
+      "#cc0000",
+      []
+    ],
+    [
+      "gas_sensor_1796886453669_bh1leo3w7:VCC",
+      "breadboard_1796809868185_jnfqbv1s2:bp.41",
+      "#cc0000",
+      []
+    ],
+    [
+      "gas_sensor_1796886453669_bh1leo3w7:GND",
+      "breadboard_1796809868185_jnfqbv1s2:bn.27",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:34",
+      "gas_sensor_1796886453669_bh1leo3w7:AOUT",
+      "#22c55e",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:27",
+      "gas_sensor_1796886453669_bh1leo3w7:DOUT",
+      "#FF00FF",
+      []
+    ]
+  ]
+}
